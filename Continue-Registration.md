@@ -48,6 +48,7 @@
 `      jQuery("#country").val(ymaps.geolocation.country);`<br>
 `   }`<br>
 `</script>`<br>
+***
 **Скрипт для автоматического заполнения страны/города**<br>
 `<script type="text/javascript">`<br>
 `   $("#photo").cropper({`<br>
@@ -58,6 +59,7 @@
 `      }`<br>
 `   });`<br>
 `</script>`<br>
+***
 **Скрипт для переключения между блоками при выборе фотографии**<br>
 `<script type="text/javascript">`<br>
 `   function GotoEdit()`<br>
